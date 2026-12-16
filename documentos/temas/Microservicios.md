@@ -705,7 +705,7 @@ a mano. A continuación le indicamos que el fichero de log será la
 propia consola, con lo que todo lo que ejecutemos irá directamente
 ahí.
 
-> Como la [documentación indica](http://docs.gunicorn.org/en/latest/run.html),
+> Como la [documentación indica](https://gunicorn.org/run/),
 > `gunicorn` llama a la función que se le indica, con el entorno y la
 > variable a la que se le añade la respuesta. La podemos escribir
 > nosotros si queremos, pero los microframeworks se encargan de
